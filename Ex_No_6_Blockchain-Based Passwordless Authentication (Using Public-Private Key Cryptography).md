@@ -96,21 +96,19 @@ contract PasswordlessAuthDemo {
 # Expected Output:
 Users can register without a password.
 
+<img width="1916" height="1122" alt="image" src="https://github.com/user-attachments/assets/deb6ac40-3be3-46b4-ac79-e42e46b6c1b5" />
 
 Users sign a challenge with their private key for authentication.
 
+<img width="1907" height="1117" alt="image" src="https://github.com/user-attachments/assets/912a046b-e831-4dbd-9250-c9b39fad323a" />
 
 The smart contract verifies signatures to confirm identity.
-
-
+<img width="1912" height="1098" alt="image" src="https://github.com/user-attachments/assets/b63d6f18-3e5d-41f6-8a7d-9e6d8e6ca4b5" />
 
 # High-Level Overview:
 Eliminates password hacks & phishing attacks.
-
-
 Uses Ethereum's built-in cryptographic functions.
-
-
 Inspired by Web3 login solutions like MetaMask authentication.
 
 # RESULT: 
+Thus implementation of a secure passwordless authentication system using public-private key cryptography on Ethereum was successfully.
